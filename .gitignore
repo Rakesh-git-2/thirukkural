@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+.next/
+web/out/
+data/raw/
+data/search-index.json
+*.tsbuildinfo
+*.log
+.env
+.env.local
+.DS_Store

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+
+<defs>
+  <linearGradient id="bg_117" x1="100%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%"   style="stop-color:#08081B"/>
+    <stop offset="50%"  style="stop-color:#0F0F2D"/>
+    <stop offset="100%" style="stop-color:#191A42"/>
+  </linearGradient>
+  <radialGradient id="glow_117" cx="25%" cy="20%" r="55%">
+    <stop offset="0%"   style="stop-color:#DF9B5C;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#08081B;stop-opacity:0"/>
+  </radialGradient>
+</defs>
+<rect width="600" height="340" fill="url(#bg_117)"/>
+<rect width="600" height="340" fill="url(#glow_117)"/>
+
+<defs>
+  <pattern id="kolam" x="0" y="0" width="56" height="56" patternUnits="userSpaceOnUse">
+    <circle cx="8"  cy="8"  r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="28" cy="8"  r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="48" cy="8"  r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="8"  cy="28" r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="28" cy="28" r="2"   fill="#E19046" opacity="0.32"/>
+    <circle cx="48" cy="28" r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="8"  cy="48" r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="28" cy="48" r="1.2" fill="#E19046" opacity="0.22"/>
+    <circle cx="48" cy="48" r="1.2" fill="#E19046" opacity="0.22"/>
+    <path d="M8 8 Q28 3 48 8"   stroke="#E19046" stroke-width="0.7" fill="none" opacity="0.10"/>
+    <path d="M8 48 Q28 53 48 48" stroke="#E19046" stroke-width="0.7" fill="none" opacity="0.10"/>
+    <path d="M8 8 Q3 28 8 48"   stroke="#E19046" stroke-width="0.7" fill="none" opacity="0.10"/>
+    <path d="M48 8 Q53 28 48 48" stroke="#E19046" stroke-width="0.7" fill="none" opacity="0.10"/>
+    <path d="M28 16 L40 28 L28 40 L16 28 Z" stroke="#E19046" stroke-width="0.7" fill="none" opacity="0.14"/>
+  </pattern>
+</defs>
+<rect width="600" height="340" fill="url(#kolam)"/>
+
+<g opacity="0.28">
+  <circle cx="440" cy="110" r="40" fill="#DF9B5C" opacity="0.15"/>
+  <circle cx="440" cy="110" r="40" fill="none" stroke="#DF9B5C" stroke-width="1.5"/>
+  <circle cx="454.0" cy="96.0" r="28.0" fill="#0F0F2D" opacity="0.9"/>
+  <circle cx="440" cy="110" r="4.8" fill="#E4BB94" opacity="0.7"/>
+  <line x1="440" y1="110" x2="496.0" y2="110.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="488.5" y2="138.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="468.0" y2="158.5" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="440.0" y2="166.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="412.0" y2="158.5" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="391.5" y2="138.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="384.0" y2="110.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="391.5" y2="82.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="412.0" y2="61.5" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="440.0" y2="54.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="468.0" y2="61.5" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/><line x1="440" y1="110" x2="488.5" y2="82.0" stroke="#DF9B5C" stroke-width="1" opacity="0.2"/>
+</g>
+<g opacity="0.2"><ellipse cx="398.0" cy="240.0" rx="4" ry="6" transform="rotate(0,398.0,240.0)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="392.5" cy="247.6" rx="4" ry="6" transform="rotate(72,392.5,247.6)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="383.5" cy="244.7" rx="4" ry="6" transform="rotate(144,383.5,244.7)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="383.5" cy="235.3" rx="4" ry="6" transform="rotate(216,383.5,235.3)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="392.5" cy="232.4" rx="4" ry="6" transform="rotate(288,392.5,232.4)" fill="#DF9B5C" opacity="0.6"/><circle cx="390" cy="240" r="3" fill="#E4BB94" opacity="0.8"/><ellipse cx="368.0" cy="258.0" rx="4" ry="6" transform="rotate(0,368.0,258.0)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="362.5" cy="265.6" rx="4" ry="6" transform="rotate(72,362.5,265.6)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="353.5" cy="262.7" rx="4" ry="6" transform="rotate(144,353.5,262.7)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="353.5" cy="253.3" rx="4" ry="6" transform="rotate(216,353.5,253.3)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="362.5" cy="250.4" rx="4" ry="6" transform="rotate(288,362.5,250.4)" fill="#DF9B5C" opacity="0.6"/><circle cx="360" cy="258" r="3" fill="#E4BB94" opacity="0.8"/><ellipse cx="426.0" cy="252.0" rx="4" ry="6" transform="rotate(0,426.0,252.0)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="420.5" cy="259.6" rx="4" ry="6" transform="rotate(72,420.5,259.6)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="411.5" cy="256.7" rx="4" ry="6" transform="rotate(144,411.5,256.7)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="411.5" cy="247.3" rx="4" ry="6" transform="rotate(216,411.5,247.3)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="420.5" cy="244.4" rx="4" ry="6" transform="rotate(288,420.5,244.4)" fill="#DF9B5C" opacity="0.6"/><circle cx="418" cy="252" r="3" fill="#E4BB94" opacity="0.8"/><ellipse cx="384.0" cy="218.0" rx="4" ry="6" transform="rotate(0,384.0,218.0)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="378.5" cy="225.6" rx="4" ry="6" transform="rotate(72,378.5,225.6)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="369.5" cy="222.7" rx="4" ry="6" transform="rotate(144,369.5,222.7)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="369.5" cy="213.3" rx="4" ry="6" transform="rotate(216,369.5,213.3)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="378.5" cy="210.4" rx="4" ry="6" transform="rotate(288,378.5,210.4)" fill="#DF9B5C" opacity="0.6"/><circle cx="376" cy="218" r="3" fill="#E4BB94" opacity="0.8"/><ellipse cx="412.0" cy="270.0" rx="4" ry="6" transform="rotate(0,412.0,270.0)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="406.5" cy="277.6" rx="4" ry="6" transform="rotate(72,406.5,277.6)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="397.5" cy="274.7" rx="4" ry="6" transform="rotate(144,397.5,274.7)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="397.5" cy="265.3" rx="4" ry="6" transform="rotate(216,397.5,265.3)" fill="#DF9B5C" opacity="0.6"/><ellipse cx="406.5" cy="262.4" rx="4" ry="6" transform="rotate(288,406.5,262.4)" fill="#DF9B5C" opacity="0.6"/><circle cx="404" cy="270" r="3" fill="#E4BB94" opacity="0.8"/></g>
+
+<rect x="12" y="12" width="576" height="316" rx="6"
+      fill="none" stroke="#E19046" stroke-width="1.5" opacity="0.45"/>
+<rect x="20" y="20" width="560" height="300" rx="4"
+      fill="none" stroke="#E19046" stroke-width="0.7" opacity="0.22"/>
+
+    <g transform="rotate(0,14,14)">
+      <path d="M14 14 L36 14 M14 14 L14 36"
+            stroke="#E19046" stroke-width="2" opacity="0.65" fill="none"/>
+      <circle cx="14" cy="14" r="3" fill="#E19046" opacity="0.55"/>
+    </g>
+    <g transform="rotate(90,586,14)">
+      <path d="M586 14 L608 14 M586 14 L586 36"
+            stroke="#E19046" stroke-width="2" opacity="0.65" fill="none"/>
+      <circle cx="586" cy="14" r="3" fill="#E19046" opacity="0.55"/>
+    </g>
+    <g transform="rotate(270,14,326)">
+      <path d="M14 326 L36 326 M14 326 L14 348"
+            stroke="#E19046" stroke-width="2" opacity="0.65" fill="none"/>
+      <circle cx="14" cy="326" r="3" fill="#E19046" opacity="0.55"/>
+    </g>
+    <g transform="rotate(180,586,326)">
+      <path d="M586 326 L608 326 M586 326 L586 348"
+            stroke="#E19046" stroke-width="2" opacity="0.65" fill="none"/>
+      <circle cx="586" cy="326" r="3" fill="#E19046" opacity="0.55"/>
+    </g>
+<line x1="40" y1="238" x2="300" y2="238" stroke="#E19046" stroke-width="0.8" opacity="0.35"/>
+<circle cx="40"  cy="238" r="2" fill="#E19046" opacity="0.45"/>
+<circle cx="300" cy="238" r="2" fill="#E19046" opacity="0.45"/>
+
+<text x="46" y="100" font-family="Georgia, serif" font-size="11"
+      fill="#E19046" opacity="0.75" letter-spacing="3">CHAPTER 117</text>
+<text x="46" y="144"
+      font-family="'Noto Sans Tamil', 'Tamil MN', sans-serif"
+      font-size="24" fill="#F2EAE2" font-weight="600" opacity="0.96">
+  படர்மெலிந்திரங்கல்
+</text>
+<text x="46" y="186" font-family="Georgia, 'Times New Roman', serif"
+      font-size="15" fill="#E19046" opacity="0.85" font-style="italic">
+  Wasting Away
+</text>
+<text x="46" y="262" font-family="'Noto Sans Tamil', 'Tamil MN', sans-serif"
+      font-size="11" fill="#F2EAE2" opacity="0.42" letter-spacing="1">
+  காமத்துப்பால் · Love
+</text>
+</svg>

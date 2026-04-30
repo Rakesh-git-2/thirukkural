@@ -1,0 +1,1731 @@
+[
+  {
+    "id": 1,
+    "name_tamil": "கடவுள் வாழ்த்து",
+    "name_english": "The Praise of God",
+    "section": "aram",
+    "description": "The Praise of God: Kurals 1–10 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/001.webp",
+    "illustration_theme": "Ancient Tamil temple gopuram at golden sunrise, oil lamps glowing in foreground, lotus flowers floating in temple tank",
+    "kural_range": [
+      1,
+      10
+    ]
+  },
+  {
+    "id": 2,
+    "name_tamil": "வான்சிறப்பு",
+    "name_english": "The Excellence of Rain",
+    "section": "aram",
+    "description": "The Excellence of Rain: Kurals 11–20 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/002.webp",
+    "illustration_theme": "Monsoon rain falling on lush Tamil Nadu paddy fields, dark dramatic clouds, peacock sheltering under banyan tree",
+    "kural_range": [
+      11,
+      20
+    ]
+  },
+  {
+    "id": 3,
+    "name_tamil": "நீத்தார் பெருமை",
+    "name_english": "The Greatness of Ascetics",
+    "section": "aram",
+    "description": "The Greatness of Ascetics: Kurals 21–30 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/003.webp",
+    "illustration_theme": "Ancient banyan tree with massive aerial roots, simple meditation mat beneath, oil lamp and sacred texts, misty forest ashram",
+    "kural_range": [
+      21,
+      30
+    ]
+  },
+  {
+    "id": 4,
+    "name_tamil": "அறன்வலியுறுத்தல்",
+    "name_english": "Assertion of Virtue",
+    "section": "aram",
+    "description": "Assertion of Virtue: Kurals 31–40 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/004.webp",
+    "illustration_theme": "Grand temple corridor with ornate pillars, light streaming through, kolam pattern on stone floor, brass oil lamp rows",
+    "kural_range": [
+      31,
+      40
+    ]
+  },
+  {
+    "id": 5,
+    "name_tamil": "இல்வாழ்க்கை",
+    "name_english": "Domestic Life",
+    "section": "aram",
+    "description": "Domestic Life: Kurals 41–50 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/005.webp",
+    "illustration_theme": "Traditional Tamil agraharam street, jasmine-draped courtyard, brass vessels, tulsi plant, warm sunlight through wooden doors",
+    "kural_range": [
+      41,
+      50
+    ]
+  },
+  {
+    "id": 6,
+    "name_tamil": "வாழ்க்கைத் துணைநலம்",
+    "name_english": "The Good Wife's Excellence",
+    "section": "aram",
+    "description": "The Good Wife's Excellence: Kurals 51–60 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/006.webp",
+    "illustration_theme": "Jasmine garlands and brass lamp arrangement, traditional kolam at doorstep, silk fabric draping, morning light",
+    "kural_range": [
+      51,
+      60
+    ]
+  },
+  {
+    "id": 7,
+    "name_tamil": "மக்கட்பேறு",
+    "name_english": "The Blessing of Children",
+    "section": "aram",
+    "description": "The Blessing of Children: Kurals 61–70 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/007.webp",
+    "illustration_theme": "Small footprints on kolam-decorated floor, traditional wooden cradle with silk cloth, toy elephant and peacock, scattered petals",
+    "kural_range": [
+      61,
+      70
+    ]
+  },
+  {
+    "id": 8,
+    "name_tamil": "அன்புடைமை",
+    "name_english": "Possessing Love",
+    "section": "aram",
+    "description": "Possessing Love: Kurals 71–80 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/008.webp",
+    "illustration_theme": "Two intertwined jasmine garlands, warm lamp light, lotus in bloom, golden light rays, tender morning atmosphere",
+    "kural_range": [
+      71,
+      80
+    ]
+  },
+  {
+    "id": 9,
+    "name_tamil": "விருந்தோம்பல்",
+    "name_english": "Hospitality",
+    "section": "aram",
+    "description": "Hospitality: Kurals 81–90 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/009.webp",
+    "illustration_theme": "Elaborate banana leaf meal setup, brass vessels with payasam, traditional floor seating, flower rangoli welcome",
+    "kural_range": [
+      81,
+      90
+    ]
+  },
+  {
+    "id": 10,
+    "name_tamil": "இனியவைகூறல்",
+    "name_english": "The Utterance of Pleasant Words",
+    "section": "aram",
+    "description": "The Utterance of Pleasant Words: Kurals 91–100 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/010.webp",
+    "illustration_theme": "Songbird on flowering branch, jasmine and lotus arrangement, gentle breeze through temple garden, musical veena in background",
+    "kural_range": [
+      91,
+      100
+    ]
+  },
+  {
+    "id": 11,
+    "name_tamil": "செய்ந்நன்றி அறிதல்",
+    "name_english": "Gratitude",
+    "section": "aram",
+    "description": "Gratitude: Kurals 101–110 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/011.webp",
+    "illustration_theme": "Hands offering flowers to temple deity, brass plate with turmeric and kumkum, gratitude ritual items",
+    "kural_range": [
+      101,
+      110
+    ]
+  },
+  {
+    "id": 12,
+    "name_tamil": "நடுவு நிலைமை",
+    "name_english": "Impartiality",
+    "section": "aram",
+    "description": "Impartiality: Kurals 111–120 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/012.webp",
+    "illustration_theme": "Traditional weighing balance in brass, perfectly balanced, temple justice hall setting, stone pillars, even light",
+    "kural_range": [
+      111,
+      120
+    ]
+  },
+  {
+    "id": 13,
+    "name_tamil": "அடக்கமுடைமை",
+    "name_english": "The Possession of Self-Restraint",
+    "section": "aram",
+    "description": "The Possession of Self-Restraint: Kurals 121–130 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/013.webp",
+    "illustration_theme": "Still temple pond with single lotus, reflection perfect and undisturbed, morning mist, ancient stone steps",
+    "kural_range": [
+      121,
+      130
+    ]
+  },
+  {
+    "id": 14,
+    "name_tamil": "ஒழுக்கமுடைமை",
+    "name_english": "Possession of Decorum",
+    "section": "aram",
+    "description": "Possession of Decorum: Kurals 131–140 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/014.webp",
+    "illustration_theme": "Ornate temple entrance with perfect symmetry, carved stone doorway, traditional threshold design, orderly flower arrangements",
+    "kural_range": [
+      131,
+      140
+    ]
+  },
+  {
+    "id": 15,
+    "name_tamil": "பிறனில் விழையாமை",
+    "name_english": "Not Coveting Another's Wife",
+    "section": "aram",
+    "description": "Not Coveting Another's Wife: Kurals 141–150 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/015.webp",
+    "illustration_theme": "Locked temple garden gate with beautiful flowers beyond, brass lock and key, boundary wall with creeper vines",
+    "kural_range": [
+      141,
+      150
+    ]
+  },
+  {
+    "id": 16,
+    "name_tamil": "பொறையுடைமை",
+    "name_english": "Forbearance",
+    "section": "aram",
+    "description": "Forbearance: Kurals 151–160 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/016.webp",
+    "illustration_theme": "Ancient rock standing firm against ocean waves, Tamil coastal temple in background, weathered but unbroken stone",
+    "kural_range": [
+      151,
+      160
+    ]
+  },
+  {
+    "id": 17,
+    "name_tamil": "அழுக்காறாமை",
+    "name_english": "Not Being Envious",
+    "section": "aram",
+    "description": "Not Being Envious: Kurals 161–170 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/017.webp",
+    "illustration_theme": "Single lotus blooming beautifully in its own space in pond, other buds around, each at their own stage",
+    "kural_range": [
+      161,
+      170
+    ]
+  },
+  {
+    "id": 18,
+    "name_tamil": "வெஃகாமை",
+    "name_english": "Not Coveting",
+    "section": "aram",
+    "description": "Not Coveting: Kurals 171–180 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/018.webp",
+    "illustration_theme": "Simple brass lamp on stone floor, minimal possessions, clean space, contentment in simplicity, warm single flame",
+    "kural_range": [
+      171,
+      180
+    ]
+  },
+  {
+    "id": 19,
+    "name_tamil": "புறங்கூறாமை",
+    "name_english": "Not Backbiting",
+    "section": "aram",
+    "description": "Not Backbiting: Kurals 181–190 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/019.webp",
+    "illustration_theme": "Sealed scroll on wooden desk, quill put away, closed book, silence of a library, dust motes in light",
+    "kural_range": [
+      181,
+      190
+    ]
+  },
+  {
+    "id": 20,
+    "name_tamil": "பயனில சொல்லாமை",
+    "name_english": "Against Vain Speech",
+    "section": "aram",
+    "description": "Against Vain Speech: Kurals 191–200 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/020.webp",
+    "illustration_theme": "Empty ornate frame on temple wall, silent corridor, echoing stone halls, the beauty of thoughtful silence",
+    "kural_range": [
+      191,
+      200
+    ]
+  },
+  {
+    "id": 21,
+    "name_tamil": "தீவினையச்சம்",
+    "name_english": "Dread of Sin",
+    "section": "aram",
+    "description": "Dread of Sin: Kurals 201–210 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/021.webp",
+    "illustration_theme": "Dark storm clouds over temple, lightning in distance but temple stands protected, dramatic contrast of light and shadow",
+    "kural_range": [
+      201,
+      210
+    ]
+  },
+  {
+    "id": 22,
+    "name_tamil": "ஒப்புரவறிதல்",
+    "name_english": "Social Duty",
+    "section": "aram",
+    "description": "Social Duty: Kurals 211–220 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/022.webp",
+    "illustration_theme": "Community temple tank with many steps, shared water, communal bathing ghats, social gathering space",
+    "kural_range": [
+      211,
+      220
+    ]
+  },
+  {
+    "id": 23,
+    "name_tamil": "ஈகை",
+    "name_english": "Giving",
+    "section": "aram",
+    "description": "Giving: Kurals 221–230 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/023.webp",
+    "illustration_theme": "Hands pouring rice from brass vessel, golden grain flowing, generous abundance, warm light",
+    "kural_range": [
+      221,
+      230
+    ]
+  },
+  {
+    "id": 24,
+    "name_tamil": "புகழ்",
+    "name_english": "Renown",
+    "section": "aram",
+    "description": "Renown: Kurals 231–240 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/024.webp",
+    "illustration_theme": "Grand temple tower seen from afar, standing tall above the landscape, sunset glow, birds circling, enduring legacy",
+    "kural_range": [
+      231,
+      240
+    ]
+  },
+  {
+    "id": 25,
+    "name_tamil": "அருளுடைமை",
+    "name_english": "Compassion",
+    "section": "aram",
+    "description": "Compassion: Kurals 241–250 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/025.webp",
+    "illustration_theme": "Mother cow with calf under banyan tree, gentle pastoral Tamil landscape, soft evening light, tender care",
+    "kural_range": [
+      241,
+      250
+    ]
+  },
+  {
+    "id": 26,
+    "name_tamil": "புலால் மறுத்தல்",
+    "name_english": "Abstaining from Flesh",
+    "section": "aram",
+    "description": "Abstaining from Flesh: Kurals 251–260 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/026.webp",
+    "illustration_theme": "Lush vegetable garden, Tamil kitchen garden with gourds and greens, butterflies, morning dew, abundance of plant life",
+    "kural_range": [
+      251,
+      260
+    ]
+  },
+  {
+    "id": 27,
+    "name_tamil": "தவம்",
+    "name_english": "Penance",
+    "section": "aram",
+    "description": "Penance: Kurals 261–270 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/027.webp",
+    "illustration_theme": "Mountain cave with single oil lamp, simple cloth, sacred ash, Palani hills in background, austere beauty",
+    "kural_range": [
+      261,
+      270
+    ]
+  },
+  {
+    "id": 28,
+    "name_tamil": "கூடாவொழுக்கம்",
+    "name_english": "Fraudulent Conduct",
+    "section": "aram",
+    "description": "Fraudulent Conduct: Kurals 271–280 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/028.webp",
+    "illustration_theme": "Cracked mirror reflecting distorted temple image, broken pottery, withered garland, things that appear but are not",
+    "kural_range": [
+      271,
+      280
+    ]
+  },
+  {
+    "id": 29,
+    "name_tamil": "கள்ளாமை",
+    "name_english": "Absence of Fraud",
+    "section": "aram",
+    "description": "Absence of Fraud: Kurals 281–290 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/029.webp",
+    "illustration_theme": "Crystal clear temple tank water showing stones beneath perfectly, transparency, nothing hidden, morning clarity",
+    "kural_range": [
+      281,
+      290
+    ]
+  },
+  {
+    "id": 30,
+    "name_tamil": "வாய்மை",
+    "name_english": "Truthfulness",
+    "section": "aram",
+    "description": "Truthfulness: Kurals 291–300 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/030.webp",
+    "illustration_theme": "Single unflickering flame of brass lamp, steady and true, no wind, stone temple interior, unwavering light",
+    "kural_range": [
+      291,
+      300
+    ]
+  },
+  {
+    "id": 31,
+    "name_tamil": "வெகுளாமை",
+    "name_english": "Not Being Angry",
+    "section": "aram",
+    "description": "Not Being Angry: Kurals 301–310 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/031.webp",
+    "illustration_theme": "Calm river flowing around rocks smoothly, evening temple reflected in still water, peace",
+    "kural_range": [
+      301,
+      310
+    ]
+  },
+  {
+    "id": 32,
+    "name_tamil": "இன்னா செய்யாமை",
+    "name_english": "Not Injuring Others",
+    "section": "aram",
+    "description": "Not Injuring Others: Kurals 311–320 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/032.webp",
+    "illustration_theme": "Protected temple garden with walls, flowers growing safely within, gentle butterflies, no thorns, sheltered beauty",
+    "kural_range": [
+      311,
+      320
+    ]
+  },
+  {
+    "id": 33,
+    "name_tamil": "கொல்லாமை",
+    "name_english": "Not Killing",
+    "section": "aram",
+    "description": "Not Killing: Kurals 321–330 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/033.webp",
+    "illustration_theme": "Deer and birds coexisting in temple grove, Arunachala-style sacred hill, ahimsa in nature, harmonious wildlife",
+    "kural_range": [
+      321,
+      330
+    ]
+  },
+  {
+    "id": 34,
+    "name_tamil": "நிலையாமை",
+    "name_english": "Impermanence",
+    "section": "aram",
+    "description": "Impermanence: Kurals 331–340 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/034.webp",
+    "illustration_theme": "Ancient temple ruins reclaimed by nature, vines growing through crumbling stone, beautiful decay, time passing",
+    "kural_range": [
+      331,
+      340
+    ]
+  },
+  {
+    "id": 35,
+    "name_tamil": "துறவு",
+    "name_english": "Renunciation",
+    "section": "aram",
+    "description": "Renunciation: Kurals 341–350 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/035.webp",
+    "illustration_theme": "Single pair of wooden sandals outside temple door, everything else left behind, simple threshold, letting go",
+    "kural_range": [
+      341,
+      350
+    ]
+  },
+  {
+    "id": 36,
+    "name_tamil": "மெய்யுணர்தல்",
+    "name_english": "Realization of Truth",
+    "section": "aram",
+    "description": "Realization of Truth: Kurals 351–360 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/036.webp",
+    "illustration_theme": "Sunrise breaking through temple doorway, light flooding dark interior, moment of illumination, dramatic light shaft",
+    "kural_range": [
+      351,
+      360
+    ]
+  },
+  {
+    "id": 37,
+    "name_tamil": "அவாவறுத்தல்",
+    "name_english": "Curbing of Desire",
+    "section": "aram",
+    "description": "Curbing of Desire: Kurals 361–370 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/037.webp",
+    "illustration_theme": "Empty but beautiful brass vessel, polished and reflecting light, contentment in emptiness, elegant simplicity",
+    "kural_range": [
+      361,
+      370
+    ]
+  },
+  {
+    "id": 38,
+    "name_tamil": "ஊழ்",
+    "name_english": "Fate",
+    "section": "aram",
+    "description": "Fate: Kurals 371–380 from the aram (Virtue) section.",
+    "illustration_url": "/images/chapters/038.webp",
+    "illustration_theme": "Ancient palm leaf manuscript with Tamil script, mysterious symbols, old wooden reading stand, destiny written",
+    "kural_range": [
+      371,
+      380
+    ]
+  },
+  {
+    "id": 39,
+    "name_tamil": "இறைமாட்சி",
+    "name_english": "The Majesty of a King",
+    "section": "porul",
+    "description": "The Majesty of a King: Kurals 381–390 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/039.webp",
+    "illustration_theme": "Grand Chola-era throne hall, ornate carved stone pillars, royal parasol and scepter, empty majestic throne",
+    "kural_range": [
+      381,
+      390
+    ]
+  },
+  {
+    "id": 40,
+    "name_tamil": "கல்வி",
+    "name_english": "Learning",
+    "section": "porul",
+    "description": "Learning: Kurals 391–400 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/040.webp",
+    "illustration_theme": "Ancient Tamil palm leaf library, wooden shelves with manuscripts, stylus for writing, oil lamp for reading, scholarly atmosphere",
+    "kural_range": [
+      391,
+      400
+    ]
+  },
+  {
+    "id": 41,
+    "name_tamil": "கல்லாமை",
+    "name_english": "Ignorance",
+    "section": "porul",
+    "description": "Ignorance: Kurals 401–410 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/041.webp",
+    "illustration_theme": "Dark unlit library with dusty closed books, cobwebs on shelves, unused reading desk, wasted potential",
+    "kural_range": [
+      401,
+      410
+    ]
+  },
+  {
+    "id": 42,
+    "name_tamil": "கேள்வி",
+    "name_english": "Listening",
+    "section": "porul",
+    "description": "Listening: Kurals 411–420 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/042.webp",
+    "illustration_theme": "Ornate ear ornament on silk cloth, conch shell, acoustic temple mandapam, the art of hearing",
+    "kural_range": [
+      411,
+      420
+    ]
+  },
+  {
+    "id": 43,
+    "name_tamil": "அறிவுடைமை",
+    "name_english": "Wisdom",
+    "section": "porul",
+    "description": "Wisdom: Kurals 421–430 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/043.webp",
+    "illustration_theme": "Ancient astrolabe and brass compass, Tamil astronomical instruments, star charts, mathematical precision",
+    "kural_range": [
+      421,
+      430
+    ]
+  },
+  {
+    "id": 44,
+    "name_tamil": "குற்றங்கடிதல்",
+    "name_english": "Correction of Faults",
+    "section": "porul",
+    "description": "Correction of Faults: Kurals 431–440 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/044.webp",
+    "illustration_theme": "Goldsmith's tools refining metal, crucible with impurities separating, pure gold emerging, craftsman's precision",
+    "kural_range": [
+      431,
+      440
+    ]
+  },
+  {
+    "id": 45,
+    "name_tamil": "பெரியாரைத் துணைக்கோடல்",
+    "name_english": "Seeking Great Counsel",
+    "section": "porul",
+    "description": "Seeking Great Counsel: Kurals 441–450 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/045.webp",
+    "illustration_theme": "Large banyan tree providing shade to many, council of stone seats beneath, village panchayat setting",
+    "kural_range": [
+      441,
+      450
+    ]
+  },
+  {
+    "id": 46,
+    "name_tamil": "சிற்றினஞ்சேராமை",
+    "name_english": "Avoiding Mean Company",
+    "section": "porul",
+    "description": "Avoiding Mean Company: Kurals 451–460 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/046.webp",
+    "illustration_theme": "Lotus rising above muddy water, clean and untouched, separation from the mire, elegant rise above",
+    "kural_range": [
+      451,
+      460
+    ]
+  },
+  {
+    "id": 47,
+    "name_tamil": "செயலாற்றுப்படுத்தல்",
+    "name_english": "Acting with Deliberation",
+    "section": "porul",
+    "description": "Acting with Deliberation: Kurals 461–470 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/047.webp",
+    "illustration_theme": "Chess board with carved pieces, strategic positioning, thoughtful game in progress",
+    "kural_range": [
+      461,
+      470
+    ]
+  },
+  {
+    "id": 48,
+    "name_tamil": "வலியறிதல்",
+    "name_english": "Knowing One's Own Strength",
+    "section": "porul",
+    "description": "Knowing One's Own Strength: Kurals 471–480 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/048.webp",
+    "illustration_theme": "Elephant looking at its own reflection in temple tank, self-awareness, majestic self-assessment",
+    "kural_range": [
+      471,
+      480
+    ]
+  },
+  {
+    "id": 49,
+    "name_tamil": "காலமறிதல்",
+    "name_english": "Knowing the Right Time",
+    "section": "porul",
+    "description": "Knowing the Right Time: Kurals 481–490 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/049.webp",
+    "illustration_theme": "Traditional Tamil calendar with brass pointer, astrological charts, sundial in temple courtyard",
+    "kural_range": [
+      481,
+      490
+    ]
+  },
+  {
+    "id": 50,
+    "name_tamil": "இடனறிதல்",
+    "name_english": "Choosing the Right Place",
+    "section": "porul",
+    "description": "Choosing the Right Place: Kurals 491–500 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/050.webp",
+    "illustration_theme": "Hilltop fortress, strategic location, panoramic view, geographical advantage, tactical terrain",
+    "kural_range": [
+      491,
+      500
+    ]
+  },
+  {
+    "id": 51,
+    "name_tamil": "தெரிந்துசெயல்வகை",
+    "name_english": "Selection and Execution",
+    "section": "porul",
+    "description": "Selection and Execution: Kurals 501–510 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/051.webp",
+    "illustration_theme": "Architect's tools with temple blueprint, carved stone samples, planning instruments, measured precision",
+    "kural_range": [
+      501,
+      510
+    ]
+  },
+  {
+    "id": 52,
+    "name_tamil": "வலிமையறிதல்",
+    "name_english": "Knowing Power",
+    "section": "porul",
+    "description": "Knowing Power: Kurals 511–520 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/052.webp",
+    "illustration_theme": "War elephant with ceremonial armor, powerful and disciplined, royal stable setting, contained strength",
+    "kural_range": [
+      511,
+      520
+    ]
+  },
+  {
+    "id": 53,
+    "name_tamil": "புல்லறிவாண்மை",
+    "name_english": "Foolishness",
+    "section": "porul",
+    "description": "Foolishness: Kurals 521–530 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/053.webp",
+    "illustration_theme": "Cracked pot trying to hold water, leaking vessel, wasted effort, poorly made pottery",
+    "kural_range": [
+      521,
+      530
+    ]
+  },
+  {
+    "id": 54,
+    "name_tamil": "பொச்சாவாமை",
+    "name_english": "Vigilance",
+    "section": "porul",
+    "description": "Vigilance: Kurals 531–540 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/054.webp",
+    "illustration_theme": "Watchman tower of ancient fort, oil lamp burning through night, alert and awake, eternal flame of vigilance",
+    "kural_range": [
+      531,
+      540
+    ]
+  },
+  {
+    "id": 55,
+    "name_tamil": "செங்கோன்மை",
+    "name_english": "Just Rule",
+    "section": "porul",
+    "description": "Just Rule: Kurals 541–550 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/055.webp",
+    "illustration_theme": "Perfectly straight royal scepter on silk cushion, scales of justice, dharma wheel, righteous governance",
+    "kural_range": [
+      541,
+      550
+    ]
+  },
+  {
+    "id": 56,
+    "name_tamil": "கொடுங்கோன்மை",
+    "name_english": "Cruel Rule",
+    "section": "porul",
+    "description": "Cruel Rule: Kurals 551–560 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/056.webp",
+    "illustration_theme": "Withered tree in barren landscape, drought-cracked earth, abandoned village, scorched ground",
+    "kural_range": [
+      551,
+      560
+    ]
+  },
+  {
+    "id": 57,
+    "name_tamil": "வெருவந்த செய்யாமை",
+    "name_english": "Absence of Terror",
+    "section": "porul",
+    "description": "Absence of Terror: Kurals 561–570 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/057.webp",
+    "illustration_theme": "Peaceful village under shade of royal umbrella, protected farming, happy crops, sheltered prosperity",
+    "kural_range": [
+      561,
+      570
+    ]
+  },
+  {
+    "id": 58,
+    "name_tamil": "கண்ணோட்டம்",
+    "name_english": "Graciousness",
+    "section": "porul",
+    "description": "Graciousness: Kurals 571–580 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/058.webp",
+    "illustration_theme": "Gentle rain falling on flowering garden, nurturing shower, royal garden watering, benevolent care",
+    "kural_range": [
+      571,
+      580
+    ]
+  },
+  {
+    "id": 59,
+    "name_tamil": "ஒற்றாடல்",
+    "name_english": "Espionage",
+    "section": "porul",
+    "description": "Espionage: Kurals 581–590 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/059.webp",
+    "illustration_theme": "Hidden passage in palace wall, secret doorway, shadowed corridor, intelligence and observation",
+    "kural_range": [
+      581,
+      590
+    ]
+  },
+  {
+    "id": 60,
+    "name_tamil": "ஊக்கமுடைமை",
+    "name_english": "Energy",
+    "section": "porul",
+    "description": "Energy: Kurals 591–600 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/060.webp",
+    "illustration_theme": "Sunrise over mountain range, first rays hitting peak, dynamic energy of dawn, unstoppable ascent",
+    "kural_range": [
+      591,
+      600
+    ]
+  },
+  {
+    "id": 61,
+    "name_tamil": "மடியின்மை",
+    "name_english": "Absence of Laziness",
+    "section": "porul",
+    "description": "Absence of Laziness: Kurals 601–610 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/061.webp",
+    "illustration_theme": "Busy traditional Tamil marketplace at dawn, fresh produce being set up, industrious morning, early start",
+    "kural_range": [
+      601,
+      610
+    ]
+  },
+  {
+    "id": 62,
+    "name_tamil": "ஆள்வினையுடைமை",
+    "name_english": "Manly Effort",
+    "section": "porul",
+    "description": "Manly Effort: Kurals 611–620 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/062.webp",
+    "illustration_theme": "Irrigation channel being carved through rock, agricultural engineering, persistent effort cutting through stone",
+    "kural_range": [
+      611,
+      620
+    ]
+  },
+  {
+    "id": 63,
+    "name_tamil": "இடுக்கணழியாமை",
+    "name_english": "Not Yielding to Adversity",
+    "section": "porul",
+    "description": "Not Yielding to Adversity: Kurals 621–630 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/063.webp",
+    "illustration_theme": "Palm tree bending in cyclone but not breaking, coastal Tamil Nadu storm, resilience in tempest",
+    "kural_range": [
+      621,
+      630
+    ]
+  },
+  {
+    "id": 64,
+    "name_tamil": "அமைச்சு",
+    "name_english": "The Minister",
+    "section": "porul",
+    "description": "The Minister: Kurals 631–640 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/064.webp",
+    "illustration_theme": "Ornate ministerial seal on document, royal ring, advisory scrolls, wise counsel instruments",
+    "kural_range": [
+      631,
+      640
+    ]
+  },
+  {
+    "id": 65,
+    "name_tamil": "சொல்வன்மை",
+    "name_english": "Power of Speech",
+    "section": "porul",
+    "description": "Power of Speech: Kurals 641–650 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/065.webp",
+    "illustration_theme": "Ornate speaking podium in palace court, decorated with carvings, voice amplifying architecture",
+    "kural_range": [
+      641,
+      650
+    ]
+  },
+  {
+    "id": 66,
+    "name_tamil": "வினைத்தூய்மை",
+    "name_english": "Purity of Action",
+    "section": "porul",
+    "description": "Purity of Action: Kurals 651–660 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/066.webp",
+    "illustration_theme": "Clean flowing mountain stream over smooth stones, crystal water, pure source, untainted action",
+    "kural_range": [
+      651,
+      660
+    ]
+  },
+  {
+    "id": 67,
+    "name_tamil": "வினைத்திட்பம்",
+    "name_english": "Firmness in Action",
+    "section": "porul",
+    "description": "Firmness in Action: Kurals 661–670 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/067.webp",
+    "illustration_theme": "Hammer striking heated iron on anvil, sparks flying, forging strength, decisive craft",
+    "kural_range": [
+      661,
+      670
+    ]
+  },
+  {
+    "id": 68,
+    "name_tamil": "வினைசெயல்வகை",
+    "name_english": "Method of Action",
+    "section": "porul",
+    "description": "Method of Action: Kurals 671–680 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/068.webp",
+    "illustration_theme": "Detailed loom with half-woven Kanchipuram silk, intricate pattern emerging, systematic creation",
+    "kural_range": [
+      671,
+      680
+    ]
+  },
+  {
+    "id": 69,
+    "name_tamil": "தூது",
+    "name_english": "The Envoy",
+    "section": "porul",
+    "description": "The Envoy: Kurals 681–690 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/069.webp",
+    "illustration_theme": "Messenger pigeon with scroll, ancient travel route map, diplomatic pouch, bridge between kingdoms",
+    "kural_range": [
+      681,
+      690
+    ]
+  },
+  {
+    "id": 70,
+    "name_tamil": "மன்னரைச் சேர்ந்தொழுகல்",
+    "name_english": "Conduct in the King's Presence",
+    "section": "porul",
+    "description": "Conduct in the King's Presence: Kurals 691–700 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/070.webp",
+    "illustration_theme": "Palace courtyard with proper protocol layout, marked positions, formal arrangement",
+    "kural_range": [
+      691,
+      700
+    ]
+  },
+  {
+    "id": 71,
+    "name_tamil": "குறிப்பறிதல்",
+    "name_english": "Reading Signs",
+    "section": "porul",
+    "description": "Reading Signs: Kurals 701–710 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/071.webp",
+    "illustration_theme": "Peacock feather eye pattern close-up, reading nature's signals, observation of subtle details",
+    "kural_range": [
+      701,
+      710
+    ]
+  },
+  {
+    "id": 72,
+    "name_tamil": "அவையறிதல்",
+    "name_english": "Knowing the Assembly",
+    "section": "porul",
+    "description": "Knowing the Assembly: Kurals 711–720 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/072.webp",
+    "illustration_theme": "Grand durbar hall with tiered seating, parliamentary arrangement, ancient democratic space",
+    "kural_range": [
+      711,
+      720
+    ]
+  },
+  {
+    "id": 73,
+    "name_tamil": "அவையஞ்சாமை",
+    "name_english": "Fearlessness in Assembly",
+    "section": "porul",
+    "description": "Fearlessness in Assembly: Kurals 721–730 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/073.webp",
+    "illustration_theme": "Single lamp in vast dark hall, unwavering flame, courage in darkness, standing firm alone",
+    "kural_range": [
+      721,
+      730
+    ]
+  },
+  {
+    "id": 74,
+    "name_tamil": "நாடு",
+    "name_english": "The Country",
+    "section": "porul",
+    "description": "The Country: Kurals 731–740 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/074.webp",
+    "illustration_theme": "Aerial view of fertile Tamil Nadu landscape, rivers, paddy fields, temples dotting the horizon, abundance",
+    "kural_range": [
+      731,
+      740
+    ]
+  },
+  {
+    "id": 75,
+    "name_tamil": "அரண்",
+    "name_english": "The Fortress",
+    "section": "porul",
+    "description": "The Fortress: Kurals 741–750 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/075.webp",
+    "illustration_theme": "Massive stone fort walls, moat with lotus, impenetrable defense, strategic architecture",
+    "kural_range": [
+      741,
+      750
+    ]
+  },
+  {
+    "id": 76,
+    "name_tamil": "பொருள்செயல்வகை",
+    "name_english": "Earning Wealth",
+    "section": "porul",
+    "description": "Earning Wealth: Kurals 751–760 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/076.webp",
+    "illustration_theme": "Overflowing brass granary, golden rice harvest, prosperous storehouse, agricultural wealth",
+    "kural_range": [
+      751,
+      760
+    ]
+  },
+  {
+    "id": 77,
+    "name_tamil": "படைமாட்சி",
+    "name_english": "Excellence of Army",
+    "section": "porul",
+    "description": "Excellence of Army: Kurals 761–770 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/077.webp",
+    "illustration_theme": "Row of decorated shields and spears in armory, organized military equipment, disciplined arrangement",
+    "kural_range": [
+      761,
+      770
+    ]
+  },
+  {
+    "id": 78,
+    "name_tamil": "படைச்செருக்கு",
+    "name_english": "Military Pride",
+    "section": "porul",
+    "description": "Military Pride: Kurals 771–780 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/078.webp",
+    "illustration_theme": "Battle drum and war horn arrangement, ceremonial military items, pride without arrogance",
+    "kural_range": [
+      771,
+      780
+    ]
+  },
+  {
+    "id": 79,
+    "name_tamil": "நட்பு",
+    "name_english": "Friendship",
+    "section": "porul",
+    "description": "Friendship: Kurals 781–790 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/079.webp",
+    "illustration_theme": "Two trees grown intertwined, roots merged underground, mutual support, natural bond",
+    "kural_range": [
+      781,
+      790
+    ]
+  },
+  {
+    "id": 80,
+    "name_tamil": "நட்பாராய்தல்",
+    "name_english": "Testing Friendship",
+    "section": "porul",
+    "description": "Testing Friendship: Kurals 791–800 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/080.webp",
+    "illustration_theme": "Gold being tested by touchstone, testing purity, fire assay, proving genuine quality",
+    "kural_range": [
+      791,
+      800
+    ]
+  },
+  {
+    "id": 81,
+    "name_tamil": "பழைமை",
+    "name_english": "Old Friendship",
+    "section": "porul",
+    "description": "Old Friendship: Kurals 801–810 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/081.webp",
+    "illustration_theme": "Ancient temple walls with centuries-old carvings still visible, enduring marks, time-tested bond",
+    "kural_range": [
+      801,
+      810
+    ]
+  },
+  {
+    "id": 82,
+    "name_tamil": "தீ நட்பு",
+    "name_english": "Evil Friendship",
+    "section": "porul",
+    "description": "Evil Friendship: Kurals 811–820 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/082.webp",
+    "illustration_theme": "Beautiful but poisonous oleander flower, attractive danger, deceptive beauty in nature",
+    "kural_range": [
+      811,
+      820
+    ]
+  },
+  {
+    "id": 83,
+    "name_tamil": "கூடாநட்பு",
+    "name_english": "False Friendship",
+    "section": "porul",
+    "description": "False Friendship: Kurals 821–830 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/083.webp",
+    "illustration_theme": "Mirage on hot road, illusory water, deceptive appearance, Tamil countryside heat shimmer",
+    "kural_range": [
+      821,
+      830
+    ]
+  },
+  {
+    "id": 84,
+    "name_tamil": "பேதைமை",
+    "name_english": "Folly",
+    "section": "porul",
+    "description": "Folly: Kurals 831–840 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/084.webp",
+    "illustration_theme": "Boat with no oar drifting in river, directionless, rudderless vessel, wasted journey",
+    "kural_range": [
+      831,
+      840
+    ]
+  },
+  {
+    "id": 85,
+    "name_tamil": "புல்லறிவாண்மை",
+    "name_english": "Unwise Partnership",
+    "section": "porul",
+    "description": "Unwise Partnership: Kurals 841–850 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/085.webp",
+    "illustration_theme": "Broken wheel on abandoned cart, partnership that fails, dysfunctional machinery",
+    "kural_range": [
+      841,
+      850
+    ]
+  },
+  {
+    "id": 86,
+    "name_tamil": "இகல்",
+    "name_english": "Enmity",
+    "section": "porul",
+    "description": "Enmity: Kurals 851–860 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/086.webp",
+    "illustration_theme": "Two fighting roosters separated by fence, contained aggression, territorial conflict",
+    "kural_range": [
+      851,
+      860
+    ]
+  },
+  {
+    "id": 87,
+    "name_tamil": "பகைமாட்சி",
+    "name_english": "Nobility of Enmity",
+    "section": "porul",
+    "description": "Nobility of Enmity: Kurals 861–870 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/087.webp",
+    "illustration_theme": "Two majestic lions facing each other at distance, respectful opposition, dignified rivalry",
+    "kural_range": [
+      861,
+      870
+    ]
+  },
+  {
+    "id": 88,
+    "name_tamil": "பகைத்திறம் தெரிதல்",
+    "name_english": "Knowing the Enemy",
+    "section": "porul",
+    "description": "Knowing the Enemy: Kurals 871–880 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/088.webp",
+    "illustration_theme": "Detailed map with strategic markings, intelligence gathering, fortress layout study",
+    "kural_range": [
+      871,
+      880
+    ]
+  },
+  {
+    "id": 89,
+    "name_tamil": "உட்பகை",
+    "name_english": "Internal Enemies",
+    "section": "porul",
+    "description": "Internal Enemies: Kurals 881–890 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/089.webp",
+    "illustration_theme": "Termites in wooden pillar, hidden destruction from within, unseen internal decay",
+    "kural_range": [
+      881,
+      890
+    ]
+  },
+  {
+    "id": 90,
+    "name_tamil": "பெரியாரைப் பிழையாமை",
+    "name_english": "Not Offending the Great",
+    "section": "porul",
+    "description": "Not Offending the Great: Kurals 891–900 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/090.webp",
+    "illustration_theme": "Small plant growing in shadow of great banyan, respectful coexistence, knowing one place",
+    "kural_range": [
+      891,
+      900
+    ]
+  },
+  {
+    "id": 91,
+    "name_tamil": "பெண்வழிச்சேறல்",
+    "name_english": "Submitting to Wife's Counsel",
+    "section": "porul",
+    "description": "Submitting to Wife's Counsel: Kurals 901–910 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/091.webp",
+    "illustration_theme": "Royal garden with hidden thorns, beautiful but yielding path, governance theme",
+    "kural_range": [
+      901,
+      910
+    ]
+  },
+  {
+    "id": 92,
+    "name_tamil": "வரைவின் மகளிர்",
+    "name_english": "Courtesans",
+    "section": "porul",
+    "description": "Courtesans: Kurals 911–920 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/092.webp",
+    "illustration_theme": "Ornate jewelry on velvet without a wearer, empty adornments, attraction without substance",
+    "kural_range": [
+      911,
+      920
+    ]
+  },
+  {
+    "id": 93,
+    "name_tamil": "கள்ளுண்ணாமை",
+    "name_english": "Abstaining from Wine",
+    "section": "porul",
+    "description": "Abstaining from Wine: Kurals 921–930 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/093.webp",
+    "illustration_theme": "Overturned goblet on ground, spilled dark liquid, broken vessel, rejection of intoxication",
+    "kural_range": [
+      921,
+      930
+    ]
+  },
+  {
+    "id": 94,
+    "name_tamil": "சூது",
+    "name_english": "Gambling",
+    "section": "porul",
+    "description": "Gambling: Kurals 931–940 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/094.webp",
+    "illustration_theme": "Scattered cowrie shells and dice on stone floor, game abandoned, pieces scattered",
+    "kural_range": [
+      931,
+      940
+    ]
+  },
+  {
+    "id": 95,
+    "name_tamil": "மருந்து",
+    "name_english": "Medicine",
+    "section": "porul",
+    "description": "Medicine: Kurals 941–950 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/095.webp",
+    "illustration_theme": "Traditional Tamil herbal medicine layout, mortar and pestle, neem leaves, turmeric root, healing herbs",
+    "kural_range": [
+      941,
+      950
+    ]
+  },
+  {
+    "id": 96,
+    "name_tamil": "குடிமை",
+    "name_english": "Nobility of Birth",
+    "section": "porul",
+    "description": "Nobility of Birth: Kurals 951–960 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/096.webp",
+    "illustration_theme": "Ancient family tree carved in stone, genealogy pillar, heritage inscriptions, lineage",
+    "kural_range": [
+      951,
+      960
+    ]
+  },
+  {
+    "id": 97,
+    "name_tamil": "மானம்",
+    "name_english": "Honor",
+    "section": "porul",
+    "description": "Honor: Kurals 961–970 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/097.webp",
+    "illustration_theme": "Raised royal flag on temple flagpole, pride, upright standard, dignity",
+    "kural_range": [
+      961,
+      970
+    ]
+  },
+  {
+    "id": 98,
+    "name_tamil": "பெருமை",
+    "name_english": "Greatness",
+    "section": "porul",
+    "description": "Greatness: Kurals 971–980 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/098.webp",
+    "illustration_theme": "Mountain peak above cloud line, Western Ghats summit, above all else, elevation",
+    "kural_range": [
+      971,
+      980
+    ]
+  },
+  {
+    "id": 99,
+    "name_tamil": "சான்றாண்மை",
+    "name_english": "Perfectness",
+    "section": "porul",
+    "description": "Perfectness: Kurals 981–990 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/099.webp",
+    "illustration_theme": "Perfect kolam pattern completed at dawn, mathematical precision, artistic perfection, complete beauty",
+    "kural_range": [
+      981,
+      990
+    ]
+  },
+  {
+    "id": 100,
+    "name_tamil": "பண்புடைமை",
+    "name_english": "Courtesy",
+    "section": "porul",
+    "description": "Courtesy: Kurals 991–1000 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/100.webp",
+    "illustration_theme": "Traditional welcome arrangement at house entrance, turmeric water, flowers, kolam, gracious reception",
+    "kural_range": [
+      991,
+      1000
+    ]
+  },
+  {
+    "id": 101,
+    "name_tamil": "நன்றியில் செல்வம்",
+    "name_english": "Wealth Without Beneficence",
+    "section": "porul",
+    "description": "Wealth Without Beneficence: Kurals 1001–1010 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/101.webp",
+    "illustration_theme": "Locked treasure chest in empty room, hoarded gold, unused abundance, imprisoned wealth",
+    "kural_range": [
+      1001,
+      1010
+    ]
+  },
+  {
+    "id": 102,
+    "name_tamil": "நாணுடைமை",
+    "name_english": "Modesty",
+    "section": "porul",
+    "description": "Modesty: Kurals 1011–1020 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/102.webp",
+    "illustration_theme": "Partially unfurled lotus bud, not fully open, gentle restraint, modest beauty",
+    "kural_range": [
+      1011,
+      1020
+    ]
+  },
+  {
+    "id": 103,
+    "name_tamil": "குடிசெயல்வகை",
+    "name_english": "Raising the Family",
+    "section": "porul",
+    "description": "Raising the Family: Kurals 1021–1030 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/103.webp",
+    "illustration_theme": "Strong foundation stones of traditional Tamil house being laid, building upward, family construction",
+    "kural_range": [
+      1021,
+      1030
+    ]
+  },
+  {
+    "id": 104,
+    "name_tamil": "உழவு",
+    "name_english": "Agriculture",
+    "section": "porul",
+    "description": "Agriculture: Kurals 1031–1040 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/104.webp",
+    "illustration_theme": "Beautiful Tamil paddy field with terraced irrigation, golden rice ready for harvest",
+    "kural_range": [
+      1031,
+      1040
+    ]
+  },
+  {
+    "id": 105,
+    "name_tamil": "நல்குரவு",
+    "name_english": "Poverty",
+    "section": "porul",
+    "description": "Poverty: Kurals 1041–1050 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/105.webp",
+    "illustration_theme": "Single cracked earthen pot on bare floor, minimal existence, dignified poverty, simple emptiness",
+    "kural_range": [
+      1041,
+      1050
+    ]
+  },
+  {
+    "id": 106,
+    "name_tamil": "இரவு",
+    "name_english": "Begging",
+    "section": "porul",
+    "description": "Begging: Kurals 1051–1060 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/106.webp",
+    "illustration_theme": "Empty brass bowl on temple steps, seeking alms, humble request, morning light on metal",
+    "kural_range": [
+      1051,
+      1060
+    ]
+  },
+  {
+    "id": 107,
+    "name_tamil": "இரவச்சம்",
+    "name_english": "Dread of Begging",
+    "section": "porul",
+    "description": "Dread of Begging: Kurals 1061–1070 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/107.webp",
+    "illustration_theme": "Closed hand near empty bowl but pulling back, pride preventing request, dignity conflict",
+    "kural_range": [
+      1061,
+      1070
+    ]
+  },
+  {
+    "id": 108,
+    "name_tamil": "கயமை",
+    "name_english": "Meanness",
+    "section": "porul",
+    "description": "Meanness: Kurals 1071–1080 from the porul (Wealth) section.",
+    "illustration_url": "/images/chapters/108.webp",
+    "illustration_theme": "Thorny cactus in barren land, unwelcoming, prickly existence, harsh and giving nothing",
+    "kural_range": [
+      1071,
+      1080
+    ]
+  },
+  {
+    "id": 109,
+    "name_tamil": "தகையணங்குறுத்தல்",
+    "name_english": "Beauty's Enchantment",
+    "section": "inbam",
+    "description": "Beauty's Enchantment: Kurals 1081–1090 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/109.webp",
+    "illustration_theme": "Moonlit jasmine garden, flowers glowing white in moonlight, enchanting fragrance visible as soft mist",
+    "kural_range": [
+      1081,
+      1090
+    ]
+  },
+  {
+    "id": 110,
+    "name_tamil": "குறிப்பறிதல்",
+    "name_english": "Reading Love's Signs",
+    "section": "inbam",
+    "description": "Reading Love's Signs: Kurals 1091–1100 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/110.webp",
+    "illustration_theme": "Two lotus flowers leaning toward each other in pond, almost touching, subtle attraction, gentle gravity",
+    "kural_range": [
+      1091,
+      1100
+    ]
+  },
+  {
+    "id": 111,
+    "name_tamil": "புணர்ச்சி மகிழ்தல்",
+    "name_english": "Joy of Union",
+    "section": "inbam",
+    "description": "Joy of Union: Kurals 1101–1110 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/111.webp",
+    "illustration_theme": "Intertwined jasmine and rose garland, fresh flowers bound together, union of fragrances, wedding garland",
+    "kural_range": [
+      1101,
+      1110
+    ]
+  },
+  {
+    "id": 112,
+    "name_tamil": "நலம்புனைந்துரைத்தல்",
+    "name_english": "Praising Her Beauty",
+    "section": "inbam",
+    "description": "Praising Her Beauty: Kurals 1111–1120 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/112.webp",
+    "illustration_theme": "Full moon reflected perfectly in still temple tank, beauty mirrored, silvery perfection, wonder",
+    "kural_range": [
+      1111,
+      1120
+    ]
+  },
+  {
+    "id": 113,
+    "name_tamil": "காதற்சிறப்புரைத்தல்",
+    "name_english": "Declaration of Love",
+    "section": "inbam",
+    "description": "Declaration of Love: Kurals 1121–1130 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/113.webp",
+    "illustration_theme": "Single red lotus among white ones, standing out, unique and devoted, unmistakable presence",
+    "kural_range": [
+      1121,
+      1130
+    ]
+  },
+  {
+    "id": 114,
+    "name_tamil": "நாணுத்துறவுரைத்தல்",
+    "name_english": "Abandoning Modesty",
+    "section": "inbam",
+    "description": "Abandoning Modesty: Kurals 1131–1140 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/114.webp",
+    "illustration_theme": "Fully bloomed lotus with all petals open, no hiding, complete openness, vulnerable beauty",
+    "kural_range": [
+      1131,
+      1140
+    ]
+  },
+  {
+    "id": 115,
+    "name_tamil": "அலரறிவுறுத்தல்",
+    "name_english": "Rumours of Love",
+    "section": "inbam",
+    "description": "Rumours of Love: Kurals 1141–1150 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/115.webp",
+    "illustration_theme": "Wind carrying flower petals across village, gossip spreading, scattered petals, whispered news",
+    "kural_range": [
+      1141,
+      1150
+    ]
+  },
+  {
+    "id": 116,
+    "name_tamil": "பிரிவாற்றாமை",
+    "name_english": "Pangs of Separation",
+    "section": "inbam",
+    "description": "Pangs of Separation: Kurals 1151–1160 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/116.webp",
+    "illustration_theme": "Single wilted jasmine on empty pillow, faded flower, absence felt, lonely fragrance remaining",
+    "kural_range": [
+      1151,
+      1160
+    ]
+  },
+  {
+    "id": 117,
+    "name_tamil": "படர்மெலிந்திரங்கல்",
+    "name_english": "Wasting Away",
+    "section": "inbam",
+    "description": "Wasting Away: Kurals 1161–1170 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/117.webp",
+    "illustration_theme": "Waning crescent moon over dark sea, diminishing light, thinning beauty, slow fade",
+    "kural_range": [
+      1161,
+      1170
+    ]
+  },
+  {
+    "id": 118,
+    "name_tamil": "கண்விதுப்பழிதல்",
+    "name_english": "Eyes That Ache",
+    "section": "inbam",
+    "description": "Eyes That Ache: Kurals 1171–1180 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/118.webp",
+    "illustration_theme": "Raindrop on window glass, blurred garden beyond, tears obscuring beauty, longing gaze through water",
+    "kural_range": [
+      1171,
+      1180
+    ]
+  },
+  {
+    "id": 119,
+    "name_tamil": "பசப்புறுபருவரல்",
+    "name_english": "Pallor of Grief",
+    "section": "inbam",
+    "description": "Pallor of Grief: Kurals 1181–1190 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/119.webp",
+    "illustration_theme": "Faded rangoli on stone floor, colors washed by rain, beauty eroded by sorrow, muted palette",
+    "kural_range": [
+      1181,
+      1190
+    ]
+  },
+  {
+    "id": 120,
+    "name_tamil": "தனிப்படர் மிகுதி",
+    "name_english": "Solitary Grief",
+    "section": "inbam",
+    "description": "Solitary Grief: Kurals 1191–1200 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/120.webp",
+    "illustration_theme": "Single swan on vast still lake, alone in beauty, serene isolation, elegant loneliness at twilight",
+    "kural_range": [
+      1191,
+      1200
+    ]
+  },
+  {
+    "id": 121,
+    "name_tamil": "நினைந்தவர் புலம்பல்",
+    "name_english": "Yearning Memories",
+    "section": "inbam",
+    "description": "Yearning Memories: Kurals 1201–1210 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/121.webp",
+    "illustration_theme": "Empty swing in courtyard with faded flower garland, memories of joy, gentle swaying in wind",
+    "kural_range": [
+      1201,
+      1210
+    ]
+  },
+  {
+    "id": 122,
+    "name_tamil": "கனவுநிலையுரைத்தல்",
+    "name_english": "Dream Visions",
+    "section": "inbam",
+    "description": "Dream Visions: Kurals 1211–1220 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/122.webp",
+    "illustration_theme": "Misty moonlit garden with ethereal quality, dreamlike atmosphere, blurred edges, soft focus landscape",
+    "kural_range": [
+      1211,
+      1220
+    ]
+  },
+  {
+    "id": 123,
+    "name_tamil": "பொழுதுகண்டிரங்கல்",
+    "name_english": "Grieving at Evening",
+    "section": "inbam",
+    "description": "Grieving at Evening: Kurals 1221–1230 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/123.webp",
+    "illustration_theme": "Dramatic Tamil Nadu sunset over ocean, evening loneliness, beautiful but melancholy dusk",
+    "kural_range": [
+      1221,
+      1230
+    ]
+  },
+  {
+    "id": 124,
+    "name_tamil": "உறுப்புநலன் அழிதல்",
+    "name_english": "Wasting of Beauty",
+    "section": "inbam",
+    "description": "Wasting of Beauty: Kurals 1231–1240 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/124.webp",
+    "illustration_theme": "Dried flower garland that was once fresh, beauty in decay, preserved memory of bloom",
+    "kural_range": [
+      1231,
+      1240
+    ]
+  },
+  {
+    "id": 125,
+    "name_tamil": "நெஞ்சொடுகிளத்தல்",
+    "name_english": "Speaking to the Heart",
+    "section": "inbam",
+    "description": "Speaking to the Heart: Kurals 1241–1250 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/125.webp",
+    "illustration_theme": "Single oil lamp flame with its reflection, talking to oneself, inner dialogue, intimate light",
+    "kural_range": [
+      1241,
+      1250
+    ]
+  },
+  {
+    "id": 126,
+    "name_tamil": "நிறையழிதல்",
+    "name_english": "Loss of Reserve",
+    "section": "inbam",
+    "description": "Loss of Reserve: Kurals 1251–1260 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/126.webp",
+    "illustration_theme": "Overflowing temple tank during monsoon, water breaching banks, emotion beyond containment",
+    "kural_range": [
+      1251,
+      1260
+    ]
+  },
+  {
+    "id": 127,
+    "name_tamil": "அவர்வயின் விதும்பல்",
+    "name_english": "Eager Longing",
+    "section": "inbam",
+    "description": "Eager Longing: Kurals 1261–1270 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/127.webp",
+    "illustration_theme": "Bird on branch at dawn looking toward horizon, yearning for arrival, anticipation at sunrise",
+    "kural_range": [
+      1261,
+      1270
+    ]
+  },
+  {
+    "id": 128,
+    "name_tamil": "குறிப்பறிவுறுத்தல்",
+    "name_english": "Signs of Love Revealed",
+    "section": "inbam",
+    "description": "Signs of Love Revealed: Kurals 1271–1280 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/128.webp",
+    "illustration_theme": "Anklet bells on silk cloth, intimate adornment, secret revealed through sound, delicate signal",
+    "kural_range": [
+      1271,
+      1280
+    ]
+  },
+  {
+    "id": 129,
+    "name_tamil": "புணர்ச்சிவிதும்பல்",
+    "name_english": "Longing for Reunion",
+    "section": "inbam",
+    "description": "Longing for Reunion: Kurals 1281–1290 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/129.webp",
+    "illustration_theme": "Two rivers approaching confluence point, about to merge, inevitable union, flowing together",
+    "kural_range": [
+      1281,
+      1290
+    ]
+  },
+  {
+    "id": 130,
+    "name_tamil": "நெஞ்சொடு புலத்தல்",
+    "name_english": "Quarreling with Heart",
+    "section": "inbam",
+    "description": "Quarreling with Heart: Kurals 1291–1300 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/130.webp",
+    "illustration_theme": "Torn flower garland being re-strung, mending what broken, inner conflict, repair in progress",
+    "kural_range": [
+      1291,
+      1300
+    ]
+  },
+  {
+    "id": 131,
+    "name_tamil": "புலவி",
+    "name_english": "Lovers' Quarrel",
+    "section": "inbam",
+    "description": "Lovers' Quarrel: Kurals 1301–1310 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/131.webp",
+    "illustration_theme": "Two peacocks facing away from each other on same branch, proud sulking, beautiful stubbornness",
+    "kural_range": [
+      1301,
+      1310
+    ]
+  },
+  {
+    "id": 132,
+    "name_tamil": "புலவி நுணுக்கம்",
+    "name_english": "Subtlety of Quarrel",
+    "section": "inbam",
+    "description": "Subtlety of Quarrel: Kurals 1311–1320 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/132.webp",
+    "illustration_theme": "Single jasmine petal fallen from garland, tiny grievance, small but noticed, delicate displeasure",
+    "kural_range": [
+      1311,
+      1320
+    ]
+  },
+  {
+    "id": 133,
+    "name_tamil": "ஊடலுவகை",
+    "name_english": "Joy of Reconciliation",
+    "section": "inbam",
+    "description": "Joy of Reconciliation: Kurals 1321–1330 from the inbam (Love) section.",
+    "illustration_url": "/images/chapters/133.webp",
+    "illustration_theme": "Fresh jasmine garland being placed on reunited flowers, making up, renewed fragrance, dawn after storm",
+    "kural_range": [
+      1321,
+      1330
+    ]
+  }
+]

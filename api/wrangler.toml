@@ -1,0 +1,18 @@
+name = "thirukkural-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+RATE_LIMIT_PER_MINUTE = "100"
+
+# Workers Assets — serves static files from ../data/
+# These are bundled at deploy time. Access via env.ASSETS.fetch()
+[assets]
+directory = "../data"
+binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "f46ca65a1fde42baa9a0d2f95a4a9130"
+preview_id = "0b8922f626b448d2b1dff79cab826bfe"

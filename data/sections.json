@@ -1,0 +1,32 @@
+[
+  {
+    "id": "aram",
+    "name_tamil": "அறத்துப்பால்",
+    "name_english": "Virtue",
+    "chapter_range": [
+      1,
+      38
+    ],
+    "chapter_count": 38
+  },
+  {
+    "id": "porul",
+    "name_tamil": "பொருட்பால்",
+    "name_english": "Wealth",
+    "chapter_range": [
+      39,
+      108
+    ],
+    "chapter_count": 70
+  },
+  {
+    "id": "inbam",
+    "name_tamil": "காமத்துப்பால்",
+    "name_english": "Love",
+    "chapter_range": [
+      109,
+      133
+    ],
+    "chapter_count": 25
+  }
+]

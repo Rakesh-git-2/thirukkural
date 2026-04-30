@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Tamil + English fonts ────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-noto-tamil: 'Noto Sans Tamil', sans-serif;
+}
+
+/* ── Base styles ──────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    @apply scroll-smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans;
+  }
+
+  /* Dark mode */
+  .dark body {
+    @apply bg-stone-900 text-stone-50;
+  }
+
+  /* Tamil text class */
+  .font-tamil {
+    font-family: var(--font-noto-tamil), 'Noto Sans Tamil', sans-serif;
+  }
+}
+
+/* ── Component shortcuts ─────────────────────────────────────────────────── */
+@layer components {
+  .kural-text {
+    @apply font-tamil text-2xl leading-relaxed tracking-wide;
+  }
+
+  .kural-number {
+    @apply text-xs font-medium uppercase tracking-widest text-gold-700;
+  }
+
+  .section-badge-aram {
+    @apply bg-maroon-100 text-maroon-800 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .section-badge-porul {
+    @apply bg-teal-100 text-teal-800 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .section-badge-inbam {
+    @apply bg-saffron-100 text-saffron-700 text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .btn-primary {
+    @apply bg-maroon-700 hover:bg-maroon-800 text-white px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-gold-100 hover:bg-gold-300 text-gold-900 px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+
+  .card {
+    @apply bg-white border border-stone-100 rounded-xl shadow-sm hover:shadow-md transition-shadow;
+  }
+
+  .card-dark {
+    @apply dark:bg-stone-800 dark:border-stone-700;
+  }
+
+  /* Decorative gold divider */
+  .divider-gold {
+    @apply border-t-2 border-gold-300 my-6 mx-auto w-24;
+  }
+}
+
+/* ── Kolam pattern decorative elements ──────────────────────────────────── */
+@layer utilities {
+  .kolam-bg {
+    background-image: url('/images/patterns/kolam-subtle.svg');
+    background-repeat: repeat;
+    background-size: 120px;
+    opacity: 0.05;
+  }
+}

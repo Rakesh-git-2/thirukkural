@@ -1,0 +1,31 @@
+{
+  "name": "thirukkural",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "data:scrape": "npx tsx data/scripts/scrape-blog.ts",
+    "data:build": "npx tsx data/scripts/build-database.ts",
+    "data:search-index": "npx tsx data/scripts/generate-search-index.ts",
+    "data:all": "npm run data:scrape && npm run data:build && npm run data:search-index",
+    "illustrations:placeholders": "npx tsx data/scripts/generate-placeholders.ts",
+    "illustrations:generate": "npx tsx data/scripts/generate-illustrations.ts",
+    "illustrations:dry-run": "npx tsx data/scripts/generate-illustrations.ts --dry-run",
+    "api:dev": "npm run dev --workspace=api",
+    "api:deploy": "npm run deploy --workspace=api",
+    "web:dev": "npm run dev --workspace=web",
+    "web:build": "npm run build --workspace=web",
+    "test": "npm run test --workspaces --if-present",
+    "test:api": "npm run test --workspace=api",
+    "test:web": "npm run test --workspace=web"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "zod": "^3.24.1"
+  }
+}
