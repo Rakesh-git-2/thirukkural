@@ -41,6 +41,9 @@ export const etag: MiddlewareHandler = async (c, next) => {
   }
 
   c.header('ETag', etagValue);
-  // Immutable content — cache 1 year
-  c.header('Cache-Control', 'public, max-age=31536000, immutable');
+  // Only set a default cache policy if the route hasn't already set one.
+  // e.g. /api/random sets no-store, /api/kurals?q= sets a short TTL.
+  if (!c.res.headers.get('Cache-Control')) {
+    c.header('Cache-Control', 'public, max-age=31536000, immutable');
+  }
 };

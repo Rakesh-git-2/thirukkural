@@ -1,9 +1,8 @@
 import { Hono } from 'hono';
-import type { Env } from '../types.ts';
 import { ok, err } from '../utils/response.ts';
 import { getKuralMap, getChapterMap } from '../utils/data.ts';
 
-const kurals = new Hono<{ Bindings: Env }>();
+const kurals = new Hono();
 
 // GET /api/kurals/:id
 kurals.get('/:id', async (c) => {
@@ -12,10 +11,7 @@ kurals.get('/:id', async (c) => {
     return err(c, 400, 'Kural ID must be between 1 and 1330');
   }
 
-  const [kuralMap, chapterMap] = await Promise.all([
-    getKuralMap(c.env),
-    getChapterMap(c.env),
-  ]);
+  const [kuralMap, chapterMap] = await Promise.all([getKuralMap(), getChapterMap()]);
 
   const kural = kuralMap.get(id);
   if (!kural) return err(c, 404, `Kural ${id} not found`);

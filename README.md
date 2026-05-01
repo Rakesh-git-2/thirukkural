@@ -30,8 +30,10 @@ The Thirukkural (திருக்குறள்) is a classical Tamil text wr
 
 ## Live URLs
 
-- **Frontend**: http://localhost:3001 (dev) · Cloudflare Pages (production)
-- **API**: http://localhost:8787 (dev) · `https://thirukkural-api.workers.dev` (production)
+- **Frontend**: https://thirukkural-54t.pages.dev (Cloudflare Pages)
+- **API**: https://thirukkural-rs.fly.dev (Fly.io — Singapore)
+
+> Local dev: frontend on `http://localhost:3001`, API on `http://localhost:3000`
 
 ---
 
@@ -144,7 +146,7 @@ GET /api/random?section=aram   → Random kural from a specific section
 GET /api/stats                 → Total counts + section breakdown
 ```
 
-Rate limit: 100 requests/minute per IP (enforced via Cloudflare KV).
+Rate limit: 100 requests/minute per IP.
 
 ---
 
@@ -153,8 +155,8 @@ Rate limit: 100 requests/minute per IP (enforced via Cloudflare KV).
 ```bash
 npm install
 
-# Start API (Cloudflare Worker via wrangler dev)
-npm run api:dev       # → http://localhost:8787
+# Start API (copy api/.env.local.example → api/.env.local, fill in DATABASE_URL)
+npm run api:dev       # → http://localhost:3000
 
 # Start frontend (Next.js)
 npm run web:dev       # → http://localhost:3001
@@ -197,13 +199,15 @@ npm run test:web    # Web utility tests (jsdom)
 | Layer | Technology |
 |---|---|
 | Frontend | Next.js 15 (App Router, static export) |
-| API | Cloudflare Workers + Hono |
-| Rate limiting | Cloudflare KV |
-| Search index | Pre-computed JSON (trigram + word) |
+| Frontend hosting | Cloudflare Pages |
+| API | Hono + Node.js (`@hono/node-server`) |
+| API hosting | Fly.io (Singapore, auto-stop) |
+| Database | Neon PostgreSQL (Singapore, auto-suspend) |
+| Rate limiting | In-memory (+ Cloudflare WAF outer limit) |
+| Search index | Built in-memory from DB at startup (trigram + word) |
 | Illustrations | Cloudflare Workers AI (SDXL Lightning) |
 | Image storage | Cloudflare R2 / `/public/images/` |
-| Deployment | Cloudflare Pages + Workers |
-| Testing | Vitest + `@cloudflare/vitest-pool-workers` |
+| Testing | Vitest |
 
 ---
 

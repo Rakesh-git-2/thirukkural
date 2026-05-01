@@ -1,5 +1,5 @@
 /**
- * Thirukkural API — Cloudflare Worker
+ * Thirukkural API — Hono router
  *
  * Routes:
  *   GET /api/kurals/:id           → Single kural + chapter context
@@ -14,10 +14,10 @@
  */
 
 import { Hono } from 'hono';
-import type { Env } from './types.ts';
 import { cors } from './middleware/cors.ts';
 import { etag } from './middleware/cache.ts';
 import { rateLimit } from './middleware/rateLimit.ts';
+import { securityHeaders } from './middleware/security.ts';
 import { err } from './utils/response.ts';
 import kuralsRoute from './routes/kurals.ts';
 import searchRoute from './routes/search.ts';
@@ -26,17 +26,18 @@ import sectionsRoute from './routes/sections.ts';
 import randomRoute from './routes/random.ts';
 import statsRoute from './routes/stats.ts';
 
-const app = new Hono<{ Bindings: Env }>();
+const app = new Hono();
 
 // ── Global middleware ──────────────────────────────────────────────────────────
 app.use('*', cors);
 app.use('*', rateLimit);
+app.use('*', securityHeaders);
 app.use('*', etag);
 
 // ── Routes ─────────────────────────────────────────────────────────────────────
 // Note: search (GET /api/kurals?q=) must come before /api/kurals/:id
-app.route('/api/kurals', searchRoute);   // handles ?q= queries
-app.route('/api/kurals', kuralsRoute);   // handles /:id
+app.route('/api/kurals', searchRoute);
+app.route('/api/kurals', kuralsRoute);
 app.route('/api/chapters', chaptersRoute);
 app.route('/api/sections', sectionsRoute);
 app.route('/api/random', randomRoute);
@@ -60,7 +61,6 @@ app.get('/', (c) => {
       'GET /api/random?section=aram',
       'GET /api/stats',
     ],
-    docs: '/api-docs',
   });
 });
 

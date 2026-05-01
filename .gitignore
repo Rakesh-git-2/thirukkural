@@ -9,4 +9,7 @@ data/search-index.json
 *.log
 .env
 .env.local
+.env.*.local
 .DS_Store
+# Fly.io — never commit secrets
+fly.secrets

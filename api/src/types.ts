@@ -55,9 +55,3 @@ export interface SearchIndex {
   };
 }
 
-// Cloudflare Worker bindings
-export interface Env {
-  ASSETS: Fetcher;
-  RATE_LIMIT_PER_MINUTE: string;
-  RATE_LIMIT_KV: KVNamespace;
-}

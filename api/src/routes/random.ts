@@ -1,25 +1,23 @@
 import { Hono } from 'hono';
-import type { Env } from '../types.ts';
 import { ok, err } from '../utils/response.ts';
 import { getKurals, getChapterMap } from '../utils/data.ts';
 
-const random = new Hono<{ Bindings: Env }>();
+const random = new Hono();
 
 const VALID_SECTIONS = new Set(['aram', 'porul', 'inbam']);
 
 // GET /api/random — random kural
 // GET /api/random?section=aram — random from a section
 random.get('/', async (c) => {
-  const sectionFilter = c.req.query('section')?.toLowerCase();
+  // Never cache random responses
+  c.header('Cache-Control', 'no-store');
 
+  const sectionFilter = c.req.query('section')?.toLowerCase();
   if (sectionFilter && !VALID_SECTIONS.has(sectionFilter)) {
     return err(c, 400, 'Section must be one of: aram, porul, inbam');
   }
 
-  const [allKurals, chapterMap] = await Promise.all([
-    getKurals(c.env),
-    getChapterMap(c.env),
-  ]);
+  const [allKurals, chapterMap] = await Promise.all([getKurals(), getChapterMap()]);
 
   const pool = sectionFilter
     ? allKurals.filter(k => k.section === sectionFilter)
