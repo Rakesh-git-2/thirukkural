@@ -3,43 +3,109 @@ name: Deploy
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# A second push to a branch cancels the first: no point finishing a deploy for
+# a commit that is already superseded.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  validate-data:
+  # The repository already has 57 vitest tests and a typecheck script in both
+  # workspaces. Nothing ran them, so a change that broke either still deployed.
+  check:
+    name: Typecheck and test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Typecheck
+        run: npm run typecheck --workspaces --if-present
+      - name: Test
+        run: npm test --workspaces --if-present
+
+  # The data is the product. A truncated or mis-encoded copy would still deploy
+  # and still serve plausible-looking responses, so its shape is checked rather
+  # than assumed: 1330 kurals with contiguous ids, 133 chapters of ten, every
+  # reference resolving, and Tamil that is actually in the Tamil Unicode block.
+  validate-data:
+    name: Validate data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
       - run: npx tsx data/scripts/build-database.ts --validate-only
-        continue-on-error: true  # remove once script supports --validate-only flag
 
   deploy-api:
-    needs: validate-data
+    name: Deploy API
+    needs: [check, validate-data]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - uses: superfly/flyctl-actions/setup-flyctl@master
-      - run: cd api && npm ci
+          cache: npm
+      # Pinned to a release rather than @master: whatever happens to be on that
+      # branch at run time would otherwise execute holding the Fly API token.
+      - uses: superfly/flyctl-actions/setup-flyctl@v1.5
+      - run: npm ci --no-audit --no-fund
       - run: flyctl deploy --remote-only --app thirukkural-rs
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
 
+      # Deploying and serving are different things: a container that starts and
+      # then 500s on every request is still a green deploy without this.
+      - name: Smoke test the deployed API
+        run: |
+          base="https://thirukkural-rs.fly.dev"
+          for i in $(seq 1 30); do
+            if curl -fsS "$base/" >/dev/null 2>&1; then
+              echo "responding after $((i * 2))s"
+              break
+            fi
+            if [ "$i" -eq 30 ]; then
+              echo "::error::API never responded after deploy"
+              exit 1
+            fi
+            sleep 2
+          done
+          echo "a known kural must be retrievable"
+          curl -fsS "$base/api/kurals/1" | grep -q '"data"'
+          echo "search must return an envelope"
+          curl -fsS "$base/api/search?q=virtue" | grep -q '"data"'
+          echo "an out-of-range id must 404, not 500"
+          code=$(curl -s -o /dev/null -w '%{http_code}' "$base/api/kurals/9999")
+          if [ "$code" != "404" ]; then
+            echo "::error::expected 404 for kural 9999, got $code"
+            exit 1
+          fi
+
   deploy-frontend:
-    needs: validate-data
+    name: Deploy frontend
+    needs: [check, validate-data]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: cd web && npm ci
-      - run: cd web && npm run build
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build --workspace=web
         env:
           NEXT_PUBLIC_API_URL: https://api.thirukkural.com
       - run: npx wrangler pages deploy web/out --project-name=thirukkural --branch=main

@@ -55,3 +55,22 @@ export interface SearchIndex {
   };
 }
 
+
+/**
+ * Shape of a successful response produced by `ok()`.
+ */
+export interface ApiSuccess<T = unknown> {
+  data: T;
+  meta: Record<string, unknown> & { timestamp: string };
+}
+
+/**
+ * Shape of an error response produced by `err()`.
+ */
+export interface ApiError {
+  error: {
+    status: number;
+    message: string;
+    tamil_message: string;
+  };
+}

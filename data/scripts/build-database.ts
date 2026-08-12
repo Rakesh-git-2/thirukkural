@@ -281,6 +281,131 @@ const MISSING_KURALS: Record<number, Partial<RawKuralPost>> = {
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
+// ─── Validation ──────────────────────────────────────────────────────────────
+
+/**
+ * Validate the committed data files without rebuilding them.
+ *
+ * `main()` rebuilds from `data/raw/blog-posts.json`, which is not committed, so
+ * it can never run in CI — which is why the workflow step that called it needed
+ * `continue-on-error`. This mode checks what is actually in the repository,
+ * which is the thing that ships.
+ *
+ * Structural problems fail the build: wrong counts, missing ids, dangling
+ * references, absent Tamil. Content gaps are reported but do not fail unless
+ * `--strict` is passed, because the corpus is still being filled in and a gate
+ * that is red on day one gets switched off rather than fixed.
+ */
+export function validateOnly(strict = false): void {
+  console.log('🔍 Validating committed data files...\n');
+
+  const kurals: Kural[] = JSON.parse(readFileSync(join(DATA_DIR, 'kurals.json'), 'utf-8'));
+  const chapters: Adhikaram[] = JSON.parse(readFileSync(join(DATA_DIR, 'chapters.json'), 'utf-8'));
+  const sections: Paal[] = JSON.parse(readFileSync(join(DATA_DIR, 'sections.json'), 'utf-8'));
+
+  const errors: string[] = [];
+  const warnings: string[] = [];
+
+  // ─── Counts ────────────────────────────────────────────────────────────────
+  if (kurals.length !== 1330) errors.push(`expected 1330 kurals, found ${kurals.length}`);
+  if (chapters.length !== 133) errors.push(`expected 133 chapters, found ${chapters.length}`);
+  if (sections.length !== 3) errors.push(`expected 3 sections, found ${sections.length}`);
+
+  // ─── Ids are 1..1330, contiguous, no duplicates ────────────────────────────
+  const ids = new Set(kurals.map(k => k.id));
+  if (ids.size !== kurals.length) errors.push('duplicate kural ids');
+  const missing: number[] = [];
+  for (let i = 1; i <= 1330; i++) if (!ids.has(i)) missing.push(i);
+  if (missing.length) {
+    const shown = missing.slice(0, 10).join(', ');
+    errors.push(`missing kural ids: ${shown}${missing.length > 10 ? ` (+${missing.length - 10} more)` : ''}`);
+  }
+
+  // ─── Every adhikaram holds exactly ten kurals, inside its declared range ───
+  const byChapter = new Map<number, Kural[]>();
+  for (const k of kurals) {
+    if (!byChapter.has(k.chapter_id)) byChapter.set(k.chapter_id, []);
+    byChapter.get(k.chapter_id)!.push(k);
+  }
+  for (const chapter of chapters) {
+    const members = byChapter.get(chapter.id) ?? [];
+    if (members.length !== 10) {
+      errors.push(`chapter ${chapter.id} (${chapter.name_english}) has ${members.length} kurals, expected 10`);
+      continue;
+    }
+    const [from, to] = chapter.kural_range;
+    const outside = members.filter(k => k.id < from || k.id > to);
+    if (outside.length) {
+      errors.push(`chapter ${chapter.id} declares ${from}-${to} but contains ${outside.map(k => k.id).join(', ')}`);
+    }
+  }
+
+  // ─── Referential integrity ─────────────────────────────────────────────────
+  const chapterIds = new Set(chapters.map(c => c.id));
+  const sectionIds = new Set(sections.map(s => s.id));
+  for (const k of kurals) {
+    if (!chapterIds.has(k.chapter_id)) errors.push(`kural ${k.id} references unknown chapter ${k.chapter_id}`);
+    if (!sectionIds.has(k.section)) errors.push(`kural ${k.id} has unknown section '${k.section}'`);
+    if (k.kural_number < 1 || k.kural_number > 10) {
+      errors.push(`kural ${k.id} has kural_number ${k.kural_number}, expected 1-10`);
+    }
+    if (!k.tamil?.trim()) errors.push(`kural ${k.id} has no Tamil text`);
+  }
+
+  // ─── The Tamil must actually be Tamil ──────────────────────────────────────
+  // Mojibake or a latin-1 round trip leaves the field non-empty and the counts
+  // correct, so every check above would pass while the text was ruined.
+  const tamilBlock = /[\u0B80-\u0BFF]/;
+  const notTamil = kurals.filter(k => !tamilBlock.test(k.tamil ?? ''));
+  if (notTamil.length) {
+    errors.push(`${notTamil.length} kurals contain no Tamil characters (ids: ${notTamil.slice(0, 5).map(k => k.id).join(', ')})`);
+  }
+
+  // ─── Content coverage ──────────────────────────────────────────────────────
+  const coverage = (field: keyof Kural) =>
+    kurals.filter(k => String(k[field] ?? '').trim()).length;
+
+  const fields: Array<[keyof Kural, string]> = [
+    ['tamil', 'Tamil'],
+    ['english', 'English translation'],
+    ['transliteration', 'transliteration'],
+    ['explanation', 'explanation'],
+    ['mv_explanation', 'MV commentary'],
+  ];
+
+  console.log('   coverage');
+  for (const [field, label] of fields) {
+    const have = coverage(field);
+    const pct = Math.round((have / kurals.length) * 100);
+    console.log(`     ${label.padEnd(22)} ${String(have).padStart(4)}/${kurals.length}  ${String(pct).padStart(3)}%`);
+    if (pct < 100) warnings.push(`${label}: ${kurals.length - have} missing (${100 - pct}%)`);
+  }
+  console.log('');
+
+  // ─── Report ────────────────────────────────────────────────────────────────
+  if (warnings.length) {
+    console.warn(`⚠️  ${warnings.length} content gap${warnings.length === 1 ? '' : 's'}:`);
+    for (const w of warnings) console.warn(`   • ${w}`);
+    console.warn('');
+  }
+
+  if (errors.length) {
+    console.error(`❌ ${errors.length} structural problem${errors.length === 1 ? '' : 's'}:\n`);
+    for (const e of errors.slice(0, 25)) console.error(`   • ${e}`);
+    if (errors.length > 25) console.error(`   … and ${errors.length - 25} more`);
+    process.exit(1);
+  }
+
+  console.log(`✅ ${kurals.length} kurals, ${chapters.length} chapters, ${sections.length} sections`);
+  console.log('✅ ids contiguous, every chapter holds ten, all references resolve');
+  console.log('✅ Tamil present and inside the Tamil Unicode block');
+
+  if (strict && warnings.length) {
+    console.error('\n❌ --strict: content gaps treated as failures');
+    process.exit(1);
+  }
+}
+
 function main() {
   console.log('🏗️  Building database from scraped posts...\n');
 
@@ -468,4 +593,8 @@ function main() {
   console.log(`   Section:   ${sample.section}`);
 }
 
-main();
+if (process.argv.includes('--validate-only')) {
+  validateOnly(process.argv.includes('--strict'));
+} else {
+  main();
+}
