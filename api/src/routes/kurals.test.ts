@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeAll } from 'vitest';
 import app from '../index.ts';
+import { okJson } from '../test-utils.ts';
 
 // ── Mock the data layer so tests run without a real DB ─────────────────────────
 const mockKurals = [
@@ -41,7 +42,7 @@ describe('GET /api/kurals/:id', () => {
   it('returns kural 1 with correct shape', async () => {
     const res = await app.request('/api/kurals/1');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(body.data.id).toBe(1);
     expect(typeof body.data.tamil).toBe('string');
     expect(body.data.chapter).toBeDefined();
@@ -51,7 +52,7 @@ describe('GET /api/kurals/:id', () => {
   it('returns kural 1330 (last)', async () => {
     const res = await app.request('/api/kurals/1330');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(body.data.id).toBe(1330);
   });
 
@@ -91,20 +92,20 @@ describe('GET /api/kurals?q= (search)', () => {
   it('returns array of results for English query', async () => {
     const res = await app.request('/api/kurals?q=virtue');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(Array.isArray(body.data)).toBe(true);
   });
 
   it('returns empty array for query with no matches', async () => {
     const res = await app.request('/api/kurals?q=xyzzyqqqq');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(Array.isArray(body.data)).toBe(true);
   });
 
   it('each result has id, tamil, english, chapter_id', async () => {
     const res = await app.request('/api/kurals?q=rain');
-    const body = await res.json();
+    const body = await okJson(res);
     if (body.data.length > 0) {
       const r = body.data[0];
       expect(r).toHaveProperty('id');
@@ -120,7 +121,7 @@ describe('GET /api/random', () => {
   it('returns a kural with required fields', async () => {
     const res = await app.request('/api/random');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(body.data.id).toBeGreaterThanOrEqual(1);
     expect(body.data.id).toBeLessThanOrEqual(1330);
   });
@@ -128,7 +129,7 @@ describe('GET /api/random', () => {
   it('accepts section filter', async () => {
     const res = await app.request('/api/random?section=aram');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(body.data.section).toBe('aram');
   });
 
@@ -148,7 +149,7 @@ describe('GET /api/stats', () => {
   it('returns stats with correct shape', async () => {
     const res = await app.request('/api/stats');
     expect(res.status).toBe(200);
-    const body = await res.json();
+    const body = await okJson(res);
     expect(typeof body.data.total_kurals).toBe('number');
     expect(typeof body.data.total_chapters).toBe('number');
     expect(body.data.by_section).toHaveProperty('aram');
