@@ -1,4 +1,4 @@
-# Thirukkural
+# Thirukkural by Rakesh
 
 A production-grade web application and public REST API for all 1330 verses of the Thirukkural — the ancient Tamil classic by Thiruvalluvar.
 
